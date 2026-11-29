@@ -84,6 +84,7 @@
           format = "{text}";
           on-click = "${./month.sh} info";
           signal = 4;
+          tooltip = false;
         };
 
         "custom/power" = {
