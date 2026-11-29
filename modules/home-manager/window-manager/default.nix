@@ -514,23 +514,29 @@
         # // TODO: remove on laptop?
         spawn-at-startup = "sunsetr";
 
-        window-rule = [
+        window-rule = let
+          floatingWindow = {
+            open-floating = true;
+            open-maximized-to-edges = false;
+          };
+        in [
           {
             focus-ring.active-color = colors.base06;
             open-maximized-to-edges = true;
           }
 
-          {
-            match = {
-              _props = {
+          ({
+              match._props = {
                 app-id = "org.gnome.Nautilus";
                 title = "wants to save";
               };
-            };
+            }
+            // floatingWindow)
 
-            open-floating = true;
-            open-maximized-to-edges = false;
-          }
+          ({
+              match._props.app-id = "org.gnome.NautilusPreviewer";
+            }
+            // floatingWindow)
         ];
       };
     };
