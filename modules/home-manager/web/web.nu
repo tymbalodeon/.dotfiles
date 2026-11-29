@@ -38,9 +38,35 @@ def "web default set" [browser: string] {
 
 # Browse the web
 def --wrapped web [...args: string] {
-  # TODO: allow passing `--browser` to select a different browser than the default
+  let default_browser = (web default)
 
-  run-external (web default) ...$args
+  let browser = if "--browser" in $args {
+    (
+      $args
+      | str join " "
+      | split row "--browser"
+      | last
+      | str trim
+      | split row " "
+      | first
+    )
+  } else {
+    $default_browser
+  }
+
+  let args = (
+    $args
+    | where {$in != "--browser"}
+  )
+
+  let args = if $browser != $default_browser {
+    $args
+    | where {$in != $browser}
+  } else {
+    $args
+  }
+
+  run-external $browser ...$args
 }
 
 # List available web browsers
