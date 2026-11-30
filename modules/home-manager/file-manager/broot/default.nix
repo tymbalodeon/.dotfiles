@@ -1,7 +1,8 @@
 {
   programs.broot = {
     enable = true;
-    enableNushellIntegration = true;
+    # FIXME
+    enableNushellIntegration = false;
     settings.modal = true;
   };
 }
