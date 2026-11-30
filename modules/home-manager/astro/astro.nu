@@ -222,9 +222,19 @@ def is-past [event: datetime] {
 }
 
 # FIXME: types
+def get-rise-set-time [data: any type: string] {
+  try {
+    $data
+    | get $type
+    | first
+    | into datetime
+  }
+}
+
+# FIXME: types
 def get-future-event [type: string today: any tomorrow: any] {
-  let today = ($today | get $type | first | into datetime)
-  let tomorrow = ($tomorrow | get $type | first | into datetime)
+  let today = (get-rise-set-time $today $type)
+  let tomorrow = (get-rise-set-time $tomorrow $type)
 
   if (is-past $today) {
     $tomorrow
