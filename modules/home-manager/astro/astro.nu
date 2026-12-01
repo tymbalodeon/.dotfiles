@@ -154,6 +154,23 @@ def astro [
     } catch { true }
   ) {
     try {
+      mut attempts = 0
+
+      while (
+        nmcli connection show --active
+        | from ssv
+        | where TYPE == wifi
+        | is-empty
+      ) {
+        if $attempts > 5 {
+          return
+        }
+
+        sleep 1sec
+
+        $attempts += 1
+      }
+
       let current_date = (date now)
       let today = (get-data ($current_date))
       let tomorrow = (get-data ($current_date + 1day))
