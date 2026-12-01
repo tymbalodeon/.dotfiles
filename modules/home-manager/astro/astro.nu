@@ -253,7 +253,11 @@ def get-future-event [type: string today: any tomorrow: any] {
   let today = (get-rise-set-time $today $type)
   let tomorrow = (get-rise-set-time $tomorrow $type)
 
-  if (is-past $today) {
+  if ($today | is-empty) {
+    $tomorrow
+  } else if ($tomorrow | is-empty) {
+    $today
+  } else if (is-past $today) {
     $tomorrow
   } else {
     $today
