@@ -671,11 +671,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1793759929,
-        "narHash": "sha256-L58hbJaNVV67VG15FPT9Z1W23ADc2wUezsD4puwVrh8=",
+        "lastModified": 1796171013,
+        "narHash": "sha256-G8LW5bVnByUGiuR+lOWKHGjVjFEV4IPzkREJdq+oSMY=",
         "ref": "refs/heads/trunk",
-        "rev": "e03f89da18459e68cbfabf03d32ad7ed4b3fcf8c",
-        "revCount": 180,
+        "rev": "89bdf419094145b401be75cf8c0caae59abcf33d",
+        "revCount": 187,
         "type": "git",
         "url": "ssh://git@codeberg.org/tymbalodeon/src.git"
       },
