@@ -7,19 +7,19 @@
 
       listener = [
         {
-          on-timeout = "$(${../audio/music-player/is-playing.nu}) || nu ${../monitors/brightness.nu} dim";
-          on-resume = "$(${../audio/music-player/is-playing.nu}) || nu ${../monitors/brightness.nu} restore";
+          on-timeout = "${../monitors/brightness.nu} dim";
+          on-resume = "${../monitors/brightness.nu} restore";
           timeout = 290;
         }
 
         {
-          on-resume = "$(${../audio/music-player/is-playing.nu}) || niri msg action power-on-monitors";
-          on-timeout = "$(${../audio/music-player/is-playing.nu}) || niri msg action power-off-monitors";
+          on-resume = "niri msg action power-on-monitors";
+          on-timeout = "niri msg action power-off-monitors";
           timeout = 300;
         }
 
         {
-          on-timeout = "$(${../audio/music-player/is-playing.nu}) || systemctl suspend";
+          on-timeout = "$(${../audio/is-playing.nu}) || systemctl suspend";
           timeout = 600;
         }
       ];
