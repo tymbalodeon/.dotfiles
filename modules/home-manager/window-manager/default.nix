@@ -554,6 +554,14 @@
               };
             }
             // floatingWindow)
+
+          ({
+              match._props = {
+                app-id = "^$";
+                title = "^$";
+              };
+            }
+            // floatingWindow)
         ];
       };
     };
