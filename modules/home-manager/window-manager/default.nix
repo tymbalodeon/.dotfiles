@@ -511,9 +511,10 @@
         prefer-no-csd = {};
         screenshot-path = "~/screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png";
 
-        # // TODO: remove on laptop?
+        # TODO: remove on laptop?
         spawn-at-startup = "sunsetr";
 
+        # TODO: add these via the individual modules!
         window-rule = let
           floatingWindow = {
             open-floating = true;
@@ -535,6 +536,22 @@
 
           ({
               match._props.app-id = "org.gnome.NautilusPreviewer";
+            }
+            // floatingWindow)
+
+          ({
+              match._props = {
+                app-id = "net.lutris.Lutris";
+                title = "Add games to Lutris";
+              };
+            }
+            // floatingWindow)
+
+          ({
+              match._props = {
+                app-id = "net.lutris.Lutris";
+                title = "Install";
+              };
             }
             // floatingWindow)
         ];
