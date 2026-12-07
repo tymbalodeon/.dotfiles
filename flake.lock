@@ -394,11 +394,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796531898,
-        "narHash": "sha256-qbubcicmDsxsUVthUv5WFdfAdWdFfyQmlPjSkFQ4MZs=",
+        "lastModified": 1796619730,
+        "narHash": "sha256-oTnQZxyHhr3Gi29Qv6jkeM8pAI1H3qezzf3M7te2+pQ=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "f06f91ad43ac40f9919a32d671feff3777260870",
+        "rev": "b477e688fdb29844e805cc87dd2417875fbdb853",
         "type": "github"
       },
       "original": {
@@ -648,11 +648,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796303628,
-        "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+        "lastModified": 1796436265,
+        "narHash": "sha256-FvrkC+tXHYwaAMUzBfKDwbQIvxBHfwhRmUEOt8Tr8gc=",
         "owner": "Mic92",
         "repo": "sops-nix",
-        "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+        "rev": "c60841d57ffe90c58b845298e873b63cca15afdd",
         "type": "github"
       },
       "original": {
@@ -671,11 +671,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796612802,
-        "narHash": "sha256-iODm83TrPbPYU+8WObIs+kPaEwumxvmceaUMwd/dx+U=",
+        "lastModified": 1796652556,
+        "narHash": "sha256-cpWAFqBpQGnU1goDoeP3CoV5P1pP1bgD9I3tw77Ri28=",
         "ref": "refs/heads/trunk",
-        "rev": "2518cb5b4e7df1efa323e61411ab552ef8ee3a36",
-        "revCount": 221,
+        "rev": "21f00308952580b9796ce39c50847cc3a4b02e5a",
+        "revCount": 223,
         "type": "git",
         "url": "ssh://git@codeberg.org/tymbalodeon/src.git"
       },
