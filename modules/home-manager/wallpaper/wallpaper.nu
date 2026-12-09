@@ -738,6 +738,7 @@ def "wallpaper tarot" [
 
   let output_file = $"(wallpaper-directory)/tarot-spread-($now).png"
 
+  # TODO: get geometry values dynamically
   (
     montage
       ...$cards
