@@ -506,11 +506,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -671,11 +671,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1796956391,
-        "narHash": "sha256-RLdZT0Pt5jMRc6gYSWDuzTcMK3ZmLTqUyJpQSXf+ElI=",
+        "lastModified": 1797022636,
+        "narHash": "sha256-rzu7xSRSGl2zzZkjHxV9zlMBCHiNJBI9PYkGHfIDUtk=",
         "ref": "refs/heads/trunk",
-        "rev": "6eab8a47d8b4f7fc9074c7a581a4542baaa9114b",
-        "revCount": 246,
+        "rev": "7d67280b4c055e6ac6e9d14608cb40f6f36d2870",
+        "revCount": 252,
         "type": "git",
         "url": "ssh://git@codeberg.org/tymbalodeon/src.git"
       },
