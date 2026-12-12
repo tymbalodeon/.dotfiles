@@ -175,11 +175,13 @@
     }:
       builtins.foldl' (a: b: a // b) {}
       (map mkHost
-        (map ({
-          hostName,
-          hostType,
-        }: {inherit hostName hostType;})
-        (getHosts isNixOS)));
+        (map (
+            {
+              hostName,
+              hostType,
+            }: {inherit hostName hostType;}
+          )
+          (getHosts isNixOS)));
   in {
     homeConfigurations = mkConfigurations {isNixOS = false;};
     nixosConfigurations = mkConfigurations {isNixOS = true;};
