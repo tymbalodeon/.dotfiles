@@ -184,4 +184,6 @@
     homeConfigurations = mkConfigurations {isNixOS = false;};
     nixosConfigurations = mkConfigurations {isNixOS = true;};
   };
+
+  # OK ON EMORE
 }
