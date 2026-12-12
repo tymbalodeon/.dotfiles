@@ -10,7 +10,7 @@
 
       text = ''
         def freeastroapi-api-key [] {
-          open ${config.sops.secrets."freeastroapi/api-key".path}        
+          open ${config.sops.secrets."freeastroapi/api-key".path}
         }
       '';
     }
@@ -20,7 +20,7 @@
 
       text = ''
         def openweathermap-api-key [] {
-          open ${config.sops.secrets."openweathermap/api-key".path}        
+          open ${config.sops.secrets."openweathermap/api-key".path}
         }
       '';
     }

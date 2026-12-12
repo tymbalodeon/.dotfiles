@@ -465,7 +465,7 @@ def "astro lunar-month waybar" [] {
   if ($lunar_month | is-empty) {
     return
   }
-  
+
   let month = (
     get-lunar-months
     | get ($lunar_month | into string)

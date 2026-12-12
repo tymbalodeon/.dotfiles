@@ -11,7 +11,7 @@ def screenshot-path [] {
 }
 
 def take-screenshot [path: string] {
-  niri msg action screenshot --path $path 
+  niri msg action screenshot --path $path
 }
 
 def "take-screenshot screen" [path: string] {

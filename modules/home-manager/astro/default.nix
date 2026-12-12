@@ -10,7 +10,7 @@
 
       text = ''
         def apiverve-api-key [] {
-          open ${config.sops.secrets."apiverve/api-key".path}        
+          open ${config.sops.secrets."apiverve/api-key".path}
         }
       '';
     }
