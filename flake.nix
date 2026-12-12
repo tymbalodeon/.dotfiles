@@ -184,6 +184,4 @@
     homeConfigurations = mkConfigurations {isNixOS = false;};
     nixosConfigurations = mkConfigurations {isNixOS = true;};
   };
-
-  #  TESTING!
 }
