@@ -434,11 +434,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796230989,
-        "narHash": "sha256-CiWOgpitofT1DxYYwM52wi5ZVwfgdXwSNCJ2+jFtqrw=",
+        "lastModified": 1797234421,
+        "narHash": "sha256-6byKKe5E0fJ+iTG8Mo7T210F25V/2a+KhtiLz0SHUSw=",
         "ref": "refs/heads/main",
-        "rev": "d04815784531bf1fe5e467ab78e75378a2efcd41",
-        "revCount": 231,
+        "rev": "8c8bbf00b1f83233eed0de554290cb8b8081a692",
+        "revCount": 234,
         "type": "git",
         "url": "https://codeberg.org/BANanaD3V/niri-nix"
       },
@@ -671,11 +671,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797218737,
-        "narHash": "sha256-mnu7ARcHd27V+KQYGxVtJZpUqwe/bUCcm8jBy4CJxMo=",
+        "lastModified": 1797255093,
+        "narHash": "sha256-Y3QZ3lJbbJVD/vKG9ZguXj+ywgYYx7l+bDC/loODJiQ=",
         "ref": "refs/heads/trunk",
-        "rev": "11eb638a7846c98f828ad1e19a9b12543f50de32",
-        "revCount": 285,
+        "rev": "01881c7bd6451ccafb14c48808b115bf65ab28e6",
+        "revCount": 288,
         "type": "git",
         "url": "ssh://git@codeberg.org/tymbalodeon/src.git"
       },
