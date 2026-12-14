@@ -83,8 +83,8 @@
           exec = "${./month.sh}";
           format = "{text}";
           on-click = "${./month.sh} info";
+          return-type = "json";
           signal = 4;
-          tooltip = false;
         };
 
         "custom/power" = {

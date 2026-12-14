@@ -404,7 +404,26 @@ def "astro moon waybar" [] {
   waybar-json $text $tooltip
 }
 
+def astrological-signs [] {
+  {
+    1: {sign: ♑︎ name: Capricorn}
+    2: {sign: ♒︎ name: Aquarius}
+    3: {sign: ♓︎ name: Pisces}
+    4: {sign: ♈︎ name: Aries}
+    5: {sign: ♉︎ name: Taurus}
+    6: {sign: ♊︎ name: Gemini}
+    7: {sign: ♋︎ name: Cancer}
+    8: {sign: ♌︎ name: Leo}
+    9: {sign: ♍︎ name: Virgo}
+    10: {sign: ♎︎ name: Libra}
+    11: {sign: ♏︎ name: Scorpio}
+    12: {sign: ♐︎ name: Sagittarius}
+  }
+}
+
 def get-lunar-months [] {
+  let signs = (astrological-signs)
+
   {
     1: {name: "The Devil" numeral: "XV"}
     2: {name: "The Star" numeral: "XVII"}
@@ -420,6 +439,25 @@ def get-lunar-months [] {
     12: {name: "Temperance" numeral: "XIV"}
     13: {name: "The Fool" numeral: "0"}
   }
+  | values
+  | enumerate
+  | each {
+      |month| 
+
+      let index = $month.index
+
+      let sign = if $month.index == 12 {
+        ""
+      } else {
+        $signs
+        | values
+        | get (($index + 1) mod 12)
+        | get sign
+      }
+
+      $month.item
+      | insert sign $sign
+    }
 }
 
 def "astro lunar-month" [] {
@@ -468,10 +506,21 @@ def "astro lunar-month waybar" [] {
 
   let month = (
     get-lunar-months
-    | get ($lunar_month | into string)
+    | get ($lunar_month - 1)
   )
 
-  $"($month.numeral) - ($month.name)"
+  let ordinal = match $lunar_month {
+    1 => "st"
+    2 => "nd"
+    3 => "rd"
+    _ => "th"
+  }
+
+  (
+    waybar-json
+      $"($month.numeral): ($month.name) ($month.sign)"
+      $"($lunar_month)($ordinal) lunar month"
+  )
 }
 
 def "astro sun" [] {
@@ -520,20 +569,13 @@ def "astro sign" [] {
 def "astro sign waybar" [] {
   let sign = (astro sign)
 
-  let name = {
-    ♑︎: Capricorn
-    ♒︎: Aquarius
-    ♓︎: Pisces
-    ♈︎: Aries
-    ♉︎: Taurus
-    ♊︎: Gemini
-    ♋︎: Cancer
-    ♌︎: Leo
-    ♍︎: Virgo
-    ♎︎: Libra
-    ♏︎: Scorpio
-    ♐︎: Sagittarius
-  } | get $sign
+  let name = (
+    astrological-signs
+    | values
+    | where sign == $sign
+    | first
+    | get name
+  )
 
   waybar-json $sign $name
 }
